@@ -1,17 +1,18 @@
 {
-  "_note": "Institute ki branding. colors abhi aarzi (placeholder) hain — asal logo milne par us se match karen. TODO wali cheezen user se le kar bharen.",
-  "name_ur": "انسٹیٹیوٹ آف اسلامک اسٹڈیز ڈہرکی",
+  "_note": "Colors from the JTR-style spec given by the administrator (Dec 2026). TODO items: get from the user.",
+  "name_ur": "ادارہ علوم اسلامیہ ڈہرکی",
   "name_en": "Institute of Islamic Studies Daharki",
   "short_en": "IIS Daharki",
   "tagline_ur": "TODO",
   "location": "Daharki, District Ghotki, Sindh, Pakistan",
   "facebook": "https://www.facebook.com/share/18FvBA1omi/",
-  "youtube": "TODO",
+  "youtube": "TODO: channel being created — see brand/youtube/channel-kit.md",
   "whatsapp": "TODO",
   "website": "TODO",
   "colors": {
-    "primary": "#0B5D3B",
-    "accent": "#C9A227",
+    "primary": "#0A3A2A",
+    "accent": "#E2BA68",
+    "cream": "#FCF4E1",
     "text_light": "#FFFFFF",
     "text_dark": "#1A1A1A"
   },
@@ -22,5 +23,6 @@
     "urdu": "Noto Nastaliq Urdu",
     "arabic": "Noto Naskh Arabic",
     "latin": "Poppins SemiBold"
-  }
+  },
+  "name_ur_alt": "انسٹیٹیوٹ آف اسلامک اسٹڈیز ڈہرکی"
 }

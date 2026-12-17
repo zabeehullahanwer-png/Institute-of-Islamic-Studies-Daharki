@@ -8,6 +8,7 @@ Format: `- [ ] task — owner — due — notes`. Assistant updates this after e
 - [ ] Send any existing intro/outro clip and official colours — user
 - [ ] Fill `institute/profile.md` basics (address, phone, founding year, leadership) — user
 - [ ] List affiliated madaris/makatib → `institute/affiliates.md` — user
+- [ ] Create YouTube channel using brand/youtube/channel-kit.md — user
 - [ ] Decide website domain name (see `.claude/skills/iis-website/SKILL.md`) — user
 
 ## Done
