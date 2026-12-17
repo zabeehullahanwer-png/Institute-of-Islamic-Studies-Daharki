@@ -51,3 +51,9 @@ If the user wants captions and no .srt exists, transcribe if a speech-to-text to
 
 ## Extending
 If a request needs a look the script can't produce (multi-camera, split-screen, animated logo reveal, Ken-Burns photo slideshow), write a one-off ffmpeg command in the project folder; if it'll recur, add it as a flag to `iis_edit.py` and document it here.
+
+## Student report reels (انفرادی کارکردگی رپورٹ 001, 002, …)
+`scripts/report_reel.py config.json [--preview 20]` builds the fixed JTR-style template in 9:16 and 1:1 from a JSON config (number, name, logo, speech videos, b-roll photos/clips with labels and optional times). See the docstring for the config format. Keep each report's config in `projects/<date>-report-<nnn>-<name>/`.
+
+## Transcription
+`scripts/transcribe.py INPUT OUT.json [--lang ur|ar|en|auto]` (faster-whisper large-v3; `pip install faster-whisper` if missing). Use word timestamps to place b-roll where the speech mentions it.
